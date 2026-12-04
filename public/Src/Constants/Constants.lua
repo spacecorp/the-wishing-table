@@ -1,3 +1,4 @@
+-- init
 TheWishingTable.Constants = {}
 
 TheWishingTable.Constants.Class = {

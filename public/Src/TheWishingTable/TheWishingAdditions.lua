@@ -445,7 +445,7 @@ function TheWishingTable.TheWishingAdditions.speakconsumableSpell(spellId)
   if (d.month == 11 and d.day >= 22) or (d.month == 12 and d.day <= 21) then
   end
 
-  pickedLine = consumableSpellLines[fastrandom(1, #consumableSpellLines)]
+  pickedLine = TheWishingTable.RandomizeUtil.GetRandomized("additionsSpell", consumableSpellLines)
 
   return TheWishingTable.Helpers.parseText(prefix .. pickedLine, {
     playerName = playerName,

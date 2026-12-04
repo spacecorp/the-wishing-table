@@ -824,7 +824,7 @@ function TheWishingTable.TheWishingTable.speakconsumableSpell(spellId)
     )
   end
 
-  pickedLine = consumableSpellLines[fastrandom(1, #consumableSpellLines)]
+  pickedLine = TheWishingTable.RandomizeUtil.GetRandomized("consumableSpell", consumableSpellLines)
 
   return TheWishingTable.Helpers.parseText(prefix .. pickedLine, {
     playerName = playerName,
